@@ -1,0 +1,231 @@
+/* cuustom scrollbar */
+body::-webkit-scrollbar-thumb {
+  background: linear-gradient(#1d4fb3, #538cfd);
+  border-radius: 5px;
+}
+/* cuustom scrollbar end */
+/* pricing  */
+.pricing {
+  width: 100%;
+  height: 150vh;
+  margin: 20rem 0;
+}
+.pricing-wrapper {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+.pricing-rectangle {
+  width: 40rem;
+  height: 40rem;
+  background: linear-gradient(135deg, #184fbb, transparent 80%);
+  border-radius: 8rem;
+  position: absolute;
+  top: 40%;
+  left: 15%;
+  transform: rotateZ(45deg);
+  opacity: 0.2;
+}
+.pricing-small-circle {
+  background-color: #34dd87;
+  height: 7rem;
+  width: 7rem;
+  border-radius: 50%;
+  position: absolute;
+  top: 40%;
+  right: 10%;
+}
+.pricing-large-circle {
+  height: 30rem;
+  width: 30rem;
+  border-radius: 50%;
+  background: linear-gradient(to right, transparent, #7118d6 90%);
+  position: absolute;
+  bottom: 2%;
+  right: 15%;
+  opacity: 0.2;
+}
+.pricing-header {
+  text-align: center;
+  margin-bottom: 10rem;
+}
+.pricing-header h1 {
+  color: #263b53;
+  font-size: 5rem;
+  font-family: 'Mooli', cursive;
+  letter-spacing: 0.15rem;
+  text-transform: capitalize;
+}
+.pricing-header h3 {
+  font-size: 2rem;
+  font-weight: 300;
+  color: #567599;
+  width: 80rem;
+  margin: 2rem auto;
+}
+.pricing-header p {
+  font-size: 2rem;
+  font-weight: 300;
+  margin-right: 1rem;
+}
+.reviews {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pricing-stars {
+  margin-right: 1rem;
+}
+.pricing-stars span {
+  color: #03b57f;
+  font-size: 2rem;
+}
+.pricing-trustpilot {
+  display: flex;
+  align-items: center;
+  margin-top: -0.5rem;
+}
+.pricing-trustpilot span:nth-child(1) {
+  font-size: 3.5rem;
+  color: #03b57f;
+}
+.pricing-trustpilot span:nth-child(2) {
+  font-size: 2rem;
+}
+
+.pricing-cards {
+  display: flex;
+  margin-bottom: 5rem;
+  perspective: 50rem;
+}
+.pricing-card {
+  width: 30rem;
+  height: 56rem;
+  background-color: #fff;
+  box-shadow: 0 1rem 10rem rgba(130, 162, 225, 0.4);
+  z-index: 5;
+  margin: 0 1.5rem;
+  padding: 4rem 6rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+.pricing-card-right {
+  transform: translateZ(5rem);
+}
+.pricing-card-top h3 {
+  font-size: 1.8rem;
+  font-family: 'Mooli', cursive;
+  text-transform: uppercase;
+  letter-spacing: 0.15rem;
+  margin-bottom: 2rem;
+}
+.pricing-card-left .pricing-card-top h3,
+.pricing-card-left .pricing-card-top h1 {
+  background: linear-gradient(to right, #44a1fd, #0b3f88 90%);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.pricing-card-right .pricing-card-top h3,
+.pricing-card-right .pricing-card-top h1 {
+  background: linear-gradient(to right, #ca6eff, #7118d6 90%);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.pricing-card-top h1 {
+  font-size: 5rem;
+  font-family: 'Mooli', cursive;
+  letter-spacing: 0.15rem;
+  margin-bottom: 2rem;
+}
+.pricing-card-stars {
+  margin-bottom: 4rem;
+}
+.pricing-card-stars span {
+  color: #03b57f;
+}
+.pricing-card-list {
+  margin-bottom: 3rem;
+  list-style: none;
+}
+.pricing-card-list li {
+  color: #567599;
+  font-size: 1.2rem;
+  font-weight: 300;
+  margin: 1.5rem 0;
+}
+.pricing-card-list li:nth-child(5) {
+  color: #03b57f;
+}
+.pricing-card-left .pricing-card-list li:last-child {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+.pricing-card-btn {
+  width: 27rem;
+  height: 4.5rem;
+  border-radius: 3rem;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18rem;
+}
+.pricing-card-left .pricing-card-btn {
+  background: linear-gradient(to right, #44a1fd, #0b3f88 90%);
+}
+.pricing-card-right .pricing-card-btn {
+  background: linear-gradient(to right, #ca6eff, #7118d6 90%);
+}
+
+/* pricing end */
+@media (max-width: 650px) {
+  html {
+    font-size: 52%;
+  }
+  .pricing-rectangle {
+    top: 25%;
+    left: 2%;
+  }
+  .pricing-small-circle {
+    top: 25%;
+    right: 2%;
+  }
+  .pricing-big-circle {
+    bottom: -10%;
+    right: -10%;
+  }
+  .pricing-header h1 {
+    font-size: 2rem;
+  }
+  .pricing-header h3 {
+    font-size: 1.15rem;
+    width: 90%;
+    text-align: center;
+  }
+  .reviews p,
+  .pricing-trustpilot span {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+  .pricing-card {
+    width: 40rem;
+  }
+  footer {
+    margin-top: 90rem;
+  }
+  .pricing-large-circle {
+    bottom: -10%;
+    right: 1%;
+  }
+  .pricing-rectangle {
+    top: 37%;
+    left: -5%;
+  }
+}
